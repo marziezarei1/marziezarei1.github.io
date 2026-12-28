@@ -7,11 +7,25 @@ toggle.addEventListener('click', () => {
   toggle.setAttribute('aria-expanded', String(open));
 });
 
+const closeMenu = () => {
+  menu.classList.remove('open');
+  toggle.setAttribute('aria-expanded', 'false');
+};
+
 menu.querySelectorAll('a').forEach((link) => {
-  link.addEventListener('click', () => {
-    menu.classList.remove('open');
-    toggle.setAttribute('aria-expanded', 'false');
-  });
+  link.addEventListener('click', closeMenu);
+});
+
+// Close the menu when the user clicks, taps or presses outside the toggle
+const onOutside = (event) => {
+  if (!menu.classList.contains('open')) return;
+  if (menu.contains(event.target) || toggle.contains(event.target)) return;
+  closeMenu();
+};
+document.addEventListener('click', onOutside);
+document.addEventListener('touchstart', onOutside, { passive: true });
+document.addEventListener('keydown', (event) => {
+  if (event.key === 'Escape') closeMenu();
 });
 
 // Header shadow on scroll
