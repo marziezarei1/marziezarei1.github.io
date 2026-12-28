@@ -522,6 +522,9 @@ p { margin: 0; }
 .cover-zouchan { background: linear-gradient(135deg, var(--brown-900), var(--brown-600)); }
 .cover-milad { background: linear-gradient(135deg, var(--red-900), var(--brown-700)); }
 .cover-qadam { background: linear-gradient(135deg, var(--brown-800), var(--red-700)); }
+.cover-aurelle { background: linear-gradient(135deg, var(--red-700), var(--brown-500)); }
+.cover-khane { background: linear-gradient(135deg, var(--brown-700), var(--red-800)); }
+.cover-rahkar { background: linear-gradient(135deg, var(--red-900), var(--brown-600)); }
 .cover-label { position: relative; z-index: 1; font-size: 1.5rem; font-weight: 900; letter-spacing: .3px; direction: ltr; text-align: right; }
 .cover-sub { position: relative; z-index: 1; font-size: .82rem; opacity: .88; }
 
